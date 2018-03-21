@@ -1,0 +1,1 @@
+The game will be implemented with vanilla JavaScript, HTML5, CSS, and drawn using canvas.
